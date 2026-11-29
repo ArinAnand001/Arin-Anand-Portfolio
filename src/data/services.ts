@@ -186,7 +186,13 @@ export const services: Service[] = [
     description: 'Animated logos, explainers and social motion that give a brand rhythm.',
     deliverables: ['Logo animation', 'Explainers', 'Social motion'],
     visual: 'motion',
-    samples: [],
+    samples: [
+      { type: 'video', src: 'work/motion/1.mp4', alt: 'Motion graphics and visual content portfolio video 01', title: 'Motion Design 01' },
+      { type: 'video', src: 'work/motion/2.mp4', alt: 'Motion graphics and visual content portfolio video 02', title: 'Motion Design 02' },
+      { type: 'video', src: 'work/motion/3.mp4', alt: 'Motion graphics and visual content portfolio video 03', title: 'Motion Design 03' },
+      { type: 'video', src: 'work/motion/4.mp4', alt: 'Motion graphics and visual content portfolio video 04', title: 'Motion Design 04' },
+      { type: 'video', src: 'work/motion/5.mp4', alt: 'Motion graphics and visual content portfolio video 05', title: 'Motion Design 05' },
+    ],
   },
   {
     id: 'web',
