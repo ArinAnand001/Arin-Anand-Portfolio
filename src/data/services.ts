@@ -64,7 +64,13 @@ export const services: Service[] = [
     description: 'Logos and identity systems with real personality, made to work everywhere from a visiting card to a billboard.',
     deliverables: ['Logo design', 'Brand guidelines', 'Colour & type'],
     visual: 'identity',
-    samples: [],  },
+    samples: [
+      { type: 'image', src: 'work/logo-brand-identity/1.png', alt: 'Logo design and brand identity portfolio sample 01', title: 'Brand Identity 01' },
+      { type: 'image', src: 'work/logo-brand-identity/2.png', alt: 'Logo design and brand identity portfolio sample 02', title: 'Brand Identity 02' },
+      { type: 'image', src: 'work/logo-brand-identity/3.png', alt: 'Logo design and brand identity portfolio sample 03', title: 'Brand Identity 03' },
+      { type: 'image', src: 'work/logo-brand-identity/4.png', alt: 'Logo design and brand identity portfolio sample 04', title: 'Brand Identity 04' },
+      { type: 'image', src: 'work/logo-brand-identity/5.png', alt: 'Logo design and brand identity portfolio sample 05', title: 'Brand Identity 05' },
+    ],  },
   {
     id: 'graphic-design',
     title: 'Graphic Designing',
